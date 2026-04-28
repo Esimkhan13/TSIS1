@@ -1,0 +1,49 @@
+[
+    {
+        "name": "Aruzhan",
+        "email": "aruzhan@gmail.com",
+        "birthday": "2004-05-12",
+        "group": "Work",
+        "phones": [
+            {
+                "phone": "87271234567",
+                "type": "home"
+            },
+            {
+                "phone": "+77011234567",
+                "type": "mobile"
+            },
+            {
+                "phone": "87001234567",
+                "type": "mobile"
+            }
+        ],
+        "created_at": "2026-04-28 16:00:37.195252"
+    },
+    {
+        "name": "Dias",
+        "email": "dias@company.kz",
+        "birthday": "2003-11-20",
+        "group": "Work",
+        "phones": [
+            {
+                "phone": "+77019876543",
+                "type": "work"
+            }
+        ],
+        "created_at": "2026-04-28 16:00:37.282386"
+    },
+    {
+        "name": "Mom",
+        "email": "mom@mail.kz",
+        "birthday": "1979-02-03",
+        "group": "Family",
+        "phones": [
+            {
+                "phone": "+77015550000",
+                "type": "mobile"
+            }
+        ],
+        "created_at": "2026-04-28 16:00:37.367342"
+    }
+]
